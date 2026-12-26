@@ -1,0 +1,40 @@
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\bin\Debug\panel.exe
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\bin\Debug\panel.pdb
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\ResolveAssemblyReference.cache
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\panel.MainForm.resources
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\GenerateResource.read.1.tlog
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\GenerateResource.write.1.tlog
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\panel.exe
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panel\panel\obj\Debug\panel.pdb
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.MainForm.resources
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\bin\Debug\panelV2.exe
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\bin\Debug\panelV2.pdb
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panelV2.exe
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panelV2.pdb
+D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.csproj.GenerateResource.Cache
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panelV2.exe
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panelV2.pdb
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\bin\Debug\panelV2.exe
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\bin\Debug\panelV2.pdb
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.csprojResolveAssemblyReference.cache
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.MainForm.resources
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.csproj.GenerateResource.Cache
+D:\МОИ_ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Debug\panel.properties_form.resources
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\bin\Debug\panelV2.exe
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\bin\Debug\panelV2.pdb
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.csproj.AssemblyReference.cache
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.MainForm.resources
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.properties_form.resources
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.csproj.GenerateResource.cache
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.csproj.CoreCompileInputs.cache
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panelV2.exe
+D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panelV2.pdb
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\panelV2.exe
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\panelV2.pdb
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.AssemblyReference.cache
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.MainForm.resources
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.properties_form.resources
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.GenerateResource.cache
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.CoreCompileInputs.cache
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panelV2.exe
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panelV2.pdb
