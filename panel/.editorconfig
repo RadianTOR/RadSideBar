@@ -32,7 +32,7 @@ dotnet_separate_import_directive_groups = false
 dotnet_sort_system_directives_first = false
 # Настройка заголовков для всех файлов C#
 [*.cs]
-file_header_template = Created by Visual Studio 2022\nUser: Amirzyanov M. H.( RadianTOR )\nDate: 2026\n\nCopyright (c) Amirzyanov M.H. ( amagsum@gmail.com ) All rights reserved.
+file_header_template = Created by Visual Studio 2022\nUser: Amirzyanov M. H.( RadianTOR )\nDate: 2026\n\nCopyright (c) Amirzyanov M.H. ( amagsum@gmail.com ).
 
 # Предпочтения для this. и Me.
 dotnet_style_qualification_for_event = false

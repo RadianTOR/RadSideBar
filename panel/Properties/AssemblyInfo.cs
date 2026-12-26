@@ -2,7 +2,7 @@
 // User: Amirzyanov M. H.( RadianTOR )
 // Date: 2026
 //
-// Copyright (c) Amirzyanov M.H. ( amagsum@gmail.com ) All rights reserved.
+// Copyright (c) Amirzyanov M.H. ( amagsum@gmail.com )
 
 #region Using directives
 
