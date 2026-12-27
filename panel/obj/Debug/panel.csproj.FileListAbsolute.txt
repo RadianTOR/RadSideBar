@@ -29,12 +29,12 @@ D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.csproj.GenerateRe
 D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panel.csproj.CoreCompileInputs.cache
 D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panelV2.exe
 D:\Yadisk\YandexDisk\Programming\panelV3\panel\obj\Debug\panelV2.pdb
-D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\panelV2.exe
-D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\panelV2.pdb
 D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.AssemblyReference.cache
 D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.MainForm.resources
 D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.properties_form.resources
 D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.GenerateResource.cache
 D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panel.csproj.CoreCompileInputs.cache
-D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panelV2.exe
-D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\panelV2.pdb
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\radsidebar.exe
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\bin\Debug\radsidebar.pdb
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\radsidebar.exe
+D:\Yadisk\YandexDisk\Programming\panelV4\panel\obj\Debug\radsidebar.pdb

@@ -3,24 +3,34 @@
   "WorkspaceRootPath": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|d:\\yadisk\\yandexdisk\\programming\\panelv4\\panel\\universalpatheditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\universalpatheditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\settingsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\settingsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|panel||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\properties_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\properties_form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\properties_form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|solutionrelative:panel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E0CC983-0EAF-4FDA-90B7-DF3CBC9C3938}|panel\\panel.csproj|d:\\yadisk\\yandexdisk\\programming\\panelv4\\panel\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,15 +49,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UniversalPathEditor.cs",
-              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\UniversalPathEditor.cs",
-              "RelativeDocumentMoniker": "panel\\UniversalPathEditor.cs",
-              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\UniversalPathEditor.cs",
-              "RelativeToolTip": "panel\\UniversalPathEditor.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAqwGcAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-10T16:24:42.759Z",
+              "Title": "panel",
+              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\panel.csproj",
+              "RelativeDocumentMoniker": "panel\\panel.csproj",
+              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\panel.csproj",
+              "RelativeToolTip": "panel\\panel.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-27T00:05:33.874Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs",
+              "RelativeDocumentMoniker": "panel\\MainForm.cs",
+              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs",
+              "RelativeToolTip": "panel\\MainForm.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAAMcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T00:01:37.664Z"
             },
             {
               "$type": "Document",
@@ -57,48 +78,55 @@
               "RelativeDocumentMoniker": "panel\\properties_form.cs",
               "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.cs",
               "RelativeToolTip": "panel\\properties_form.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T19:19:04.093Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-27T00:01:11.721Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "properties_form.Designer.cs",
+              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.Designer.cs",
+              "RelativeDocumentMoniker": "panel\\properties_form.Designer.cs",
+              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.Designer.cs",
+              "RelativeToolTip": "panel\\properties_form.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T00:01:06.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "properties_form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.cs",
               "RelativeDocumentMoniker": "panel\\properties_form.cs",
               "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\properties_form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "panel\\properties_form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T19:01:03.161Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-12-27T00:01:04.545Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs",
-              "RelativeDocumentMoniker": "panel\\MainForm.cs",
-              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs",
-              "RelativeToolTip": "panel\\MainForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYBAAArAAAAAAAAAA==",
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "panel\\MainForm.Designer.cs",
+              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.Designer.cs",
+              "RelativeToolTip": "panel\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:20:57.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-27T00:00:40.426Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SettingsClass.cs",
-              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\SettingsClass.cs",
-              "RelativeDocumentMoniker": "panel\\SettingsClass.cs",
-              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\SettingsClass.cs",
-              "RelativeToolTip": "panel\\SettingsClass.cs",
-              "ViewState": "AgIAAC8BAAAAAAAAAAAAABUBAAAJAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs",
+              "RelativeDocumentMoniker": "panel\\MainForm.cs",
+              "ToolTip": "D:\\Yadisk\\YandexDisk\\Programming\\panelV4\\panel\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "panel\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-08T18:18:58.969Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-27T00:00:26.897Z"
             }
           ]
         }
