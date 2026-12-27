@@ -1,6 +1,0 @@
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Release\ResolveAssemblyReference.cache
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Release\panel.MainForm.resources
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Release\GenerateResource.read.1.tlog
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Release\GenerateResource.write.1.tlog
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\bin\Release\panelV2.exe
-D:\МОИ ДОКУМЕНТЫ\SharpDevelop Projects\panelV2\panel\obj\Release\panelV2.exe
